@@ -1,55 +1,33 @@
 # Source review and publication notes
 
-Reviewed: November 15, 2026. Local source is the basis for App-specific facts;
-AR Drawing documents supplied structure and publisher contact information only.
+Reviewed: December 5, 2026. App-specific statements were checked against the current Android source. This review does not assert universal legal compliance or confirm Play Console configuration.
 
 ## Source evidence
 
-- `app/src/main/res/values/strings.xml`: installed name Reaction Lab.
-- Release merged manifest: package com.khoaidev.reactiontraining; minSdk 24;
-  VIBRATE permission; allowBackup=true; no INTERNET, camera, microphone, location,
-  contacts, media-read or broad-storage permissions. AndroidX also declares an
-  app-scoped signature permission for receiver compatibility, not user content.
-- `gradle/libs.versions.toml` and module dependencies: AndroidX/Compose/Kotlin;
-  no AdMob, Firebase analytics/crash reporting or Billing SDK in the current app.
-- `TrainingLocalDataSource.kt`: local history capped at 500, favorites and
-  preferences; clearing history preserves favorites/preferences.
-- `DuelLocalDataSource.kt`: separate match history capped at 200.
-- `TrainingUseCases.kt`: local match records currently use default player labels;
-  clears both histories; no user-entered real-name/account registration flow.
-- `MainActivity.kt`: accelerometer and volume-key events are used during play.
-- `SignalEffects.kt`: generated tones and vibration; no microphone recording.
-- `HistorySettings.kt`: history-delete, favorites and settings controls.
+- App package `com.khoaidev.reactiontraining`, installed name Reaction Lab; publisher KhoaiStore, support hvdevelopapplication@gmail.com.
+- `gradle/libs.versions.toml`: AdMob Compose wrapper 1.0.9 and Billing wrapper 1.0.4.
+- `AdMobSettings.kt`: UMP gates ad requests, rewarded callbacks grant access, privacy options appear when required; verified Premium disables advertising requests. Debug uses sample ads. Real release ad IDs remain unconfigured at review time.
+- `AppBillingConfiguration.kt`: non-consumable `free_lifetime`, purchase option `buy-lifetime`. `PremiumBilling.kt`: localized Play price, purchase flow, entitlement verification/refresh, restore, and no-backup entitlement cache. No separate developer verification server is configured.
+- `ExerciseAccess.kt` and `ExerciseAccessStore.kt`: five unlimited free exercises, shared daily allowance for other exercises, rewarded grants, local no-backup access storage; history deletion does not clear these access records.
+- `TrainingLocalDataSource.kt` / `DuelLocalDataSource.kt`: local histories capped at 500 solo / 200 match records; clearing history preserves preferences and favorites.
+- Merged debug manifest: VIBRATE, INTERNET, ACCESS_NETWORK_STATE, AD_ID, BILLING, READ_BASIC_PHONE_STATE and SDK playback/service permissions; no camera, microphone, contacts, location, media-read, or broad-storage permission.
+- `MainActivity.kt` and `SignalEffects.kt`: accelerometer, volume keys, generated sound and vibration; no microphone recording.
+- `LegalLinks.kt`, `HistorySettings.kt`, `PremiumScreen.kt`: shared policy URLs reachable from Settings and Premium, independent of billing configuration.
 
-## External references checked
+## Official references
 
-- Google Play User Data policy: https://support.google.com/googleplay/android-developer/answer/10144311
-  Privacy documents should describe actual data use, contact, retention and
-  deletion, and be available through the listing and the app.
-- Android Auto Backup: https://developer.android.com/identity/data/autobackup
-  Eligible preferences can be copied by system backup; local deletion is
-  separate from provider-controlled backup copies.
-- Google Play Data safety: https://support.google.com/googleplay/android-developer/answer/10787469
-  The form covers the actual distributed app and applicable SDK practices, not
-  just a draft or a different app from the same publisher.
+- Next-Gen Ads SDK data disclosure: https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure
+- UMP: https://developers.google.com/admob/android/privacy
+- Google privacy and advertising: https://policies.google.com/privacy and https://policies.google.com/technologies/ads
+- Google Play terms: https://play.google.com/about/play-terms/
+- Google Play refunds: https://support.google.com/googleplay/answer/2479637
+- Android backup: https://developer.android.com/identity/data/autobackup
+- Play User Data / Data safety: https://support.google.com/googleplay/android-developer/answer/10144311 and https://support.google.com/googleplay/android-developer/answer/10787469
 
-## Before publication
+## Release configuration still to verify
 
-1. Match app/developer names and contact email to the actual Play listing. The
-   current installed name is Reaction Lab; this draft also identifies Reaction
-   Training so either name resolves to the same package. Target audience, store
-   age rating and distribution countries cannot be established from source alone.
-2. Hosting: the independent Reaction_Training_Privacy_Policy repository uses
-   GitHub Pages (main branch, root). The policy identifies GitHub as the website
-   host and links its Privacy Statement. Verify both public pages after deployment.
-3. Add Privacy Policy and Terms access inside the App, and set the public privacy
-   URL in Play Console. The app interface has not been modified; publishing the separate legal
-   website does not automatically add access inside the app.
-4. Review the Data safety form against the actual signed release and all active
-   versions, countries and SDKs. Offline local processing should not be confused
-   with data sent to the developer. Do not blindly copy AR Drawing's ads/billing
-   disclosures or Data safety answers.
-5. Confirm support handling and any region-specific legal obligations with the
-   publisher. This draft does not assert universal legal compliance, choose a
-   governing country, invent a registered address, or set an unsupported minimum
-   age. Mandatory consumer/privacy rights are preserved in the wording.
+1. Configure real release ad IDs and UMP messages; test consent, rewarded completion/early close/no fill, privacy options, and Premium ad suppression on a device.
+2. Activate the exact Play product/purchase option; test purchase, pending payment, restoration and refund/revocation with a Play license tester. Source and local tests do not establish successful real transactions.
+3. Match Play Console Data safety, ads declaration, target audience and age treatment to the actual distributed SDKs and release. Do not treat local training storage as meaning that AdMob collects no data. Do not infer child-directed ad settings from this policy.
+4. Verify both GitHub Pages URLs after deployment and set the Privacy Policy URL in Play Console. HTML and Markdown contain the same section text and update date.
+5. Publisher must confirm support practices, target countries/audience, and any regional obligations; no unsupported minimum age or registered address is invented here.

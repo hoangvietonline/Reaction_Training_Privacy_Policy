@@ -1,12 +1,12 @@
 # Privacy Policy — Reaction Training
 
-Last updated: November 15, 2026
+Last updated: December 5, 2026
 
 ## Who we are and what this policy covers
 
 KhoaiStore ("we," "us," or "our") provides Reaction Training, currently displayed on Android as Reaction Lab (the "App"), package com.khoaidev.reactiontraining. This Privacy Policy explains information handled by the current App, support correspondence, and these policy pages.
 
-The App works without an App account. We do not operate a server that receives your exercise results or settings. The current App does not include advertising, in-app purchases, advertising identifiers, analytics tracking, or a third-party crash-reporting SDK. Device backup, app-store services, and support email are separate from the App's local processing, as explained below.
+The App works without an App account. We do not operate a server that receives your exercise results or settings. The App integrates Google AdMob rewarded advertising, Google User Messaging Platform (UMP) privacy messaging, and Google Play Billing for optional lifetime Premium. These services can process information outside your device as described below. We do not add a separate analytics or crash-reporting service, but the advertising SDK processes its own interaction and diagnostic data. Device backup, app-store services, and support email are separate from the App's local processing, as explained below.
 
 ## Information used and stored on your device
 
@@ -16,9 +16,25 @@ Preferences. The App stores your favorite exercise IDs and settings such as inte
 
 Inputs during play. The App processes taps, swipes, answers, timing events, and, for relevant exercises, accelerometer readings or volume-button events. These inputs let the exercise respond and calculate a result. Raw accelerometer readings and individual touch or button-event streams are not saved as a sensor recording or sent to us. Completed-session summaries are retained as described above.
 
+Exercise access and purchases. The App stores daily-use dates, temporary session reservations, reward-attempt identifiers, and unused rewarded exercise grants on your device. It also caches whether lifetime Premium has been verified. Exercise-access records and the App's Premium cache are kept in storage excluded from Android backup. Billing components process product and offer details, purchase tokens, purchase status, and entitlement information to verify, complete, and restore purchases. The App does not collect your payment-card number or Google account password.
+
+## Advertising and privacy choices
+
+The App uses Google AdMob through the Google Mobile Ads SDK to offer optional rewarded ads for additional access to exercises. Availability depends on network connectivity, ad inventory, service configuration, and privacy choices. A verified Premium entitlement removes the need for rewarded ads and disables the App's advertising requests while that entitlement is active.
+
+When advertising services are used, Google may collect and share IP addresses (which can indicate approximate location), device and account identifiers such as the Android advertising ID and app set ID, app/ad interactions such as launches, taps and video views, and diagnostic information such as SDK performance and crash logs. Google uses this information for ad delivery, measurement, analytics, and fraud prevention. The App does not request device location permission or send your saved training history to AdMob. Ad-related data processing is separate from the local exercise records described above. See Google's Privacy Policy (https://policies.google.com/privacy) and advertising information (https://policies.google.com/technologies/ads).
+
+UMP checks applicable privacy requirements and presents configured messages when required. The App requests ads only when UMP reports that ad requests are permitted; this does not necessarily mean that ads are personalized. Where UMP requires a privacy-options entry point, open Settings and choose Ad privacy choices to review or change the available choices. Android settings also provide advertising-ID controls. Declining personalization does not necessarily stop all ad-related processing; permitted limited or non-personalized ads may still involve data processing. If ads cannot be requested or completed, additional rewarded access may be unavailable; the free exercises and applicable daily access remain available.
+
+## Google Play purchases
+
+Premium is an optional, non-consumable, one-time lifetime purchase, not a subscription. Google Play handles checkout, payment information, receipts, and purchase records under Google's Privacy Policy and Google Play terms (https://play.google.com/about/play-terms/). The App and its billing library use product/offer identifiers, purchase tokens, transaction states, and verified entitlement information to display the current price, complete purchases, restore access, and respond to refunds or revoked purchases. We do not operate a separate developer purchase-verification server for this App.
+
+Use Restore purchases on the Premium screen with the Google Play account that made the purchase. Purchase verification and restoration require Google Play and a network connection. Clearing the App's local history does not delete Google Play's purchase records or cancel a purchase. Google controls retention and deletion of records held by its services; manage those records and requests through your Google account or Google Play support. If you contact us about a purchase, we may receive the order reference and details you choose to provide, and handle them as support correspondence.
+
 ## Sensors, sound, vibration, and permissions
 
-The App uses Android's vibration permission for vibration-based exercises and feedback. Sound features play generated tones through the device; they do not record audio or access the microphone. Shake exercises use the device accelerometer when available. A volume-button exercise responds to hardware key presses while that exercise is active.
+The App uses Android's vibration permission for vibration-based exercises and feedback. Advertising and billing use internet/network access, the Google Play billing permission, and advertising-ID access supplied by the integrated libraries. Library permissions may also support basic device/network state and ad playback; they do not give us access to your contacts, microphone recordings, or training history. Sound features play generated tones through the device; they do not record audio or access the microphone. Shake exercises use the device accelerometer when available. A volume-button exercise responds to hardware key presses while that exercise is active.
 
 The current App does not request access to your camera, microphone, contacts, device location, or photo library. It does not request broad shared-storage access. Sound and haptic-feedback settings control feedback features; an exercise that uses a sound or vibration as its signal can still require that signal to function.
 
@@ -40,7 +56,7 @@ Please send only information needed for your request. Do not send passwords, pay
 
 ## How information is used and shared
 
-Local information is used to run exercises, calculate and display results, save history, remember favorites, and apply your choices. The App does not automatically publish scores, provide an online leaderboard, sell training records, or share them for targeted advertising. Local two-player mode runs on one device; it is not an online matchmaking or messaging service.
+Local information is used to run exercises, calculate and display results, save history, remember favorites, and apply your choices. The App does not automatically publish scores, provide an online leaderboard, sell training records, or send those training records for targeted advertising. Google advertising, consent, and billing services receive service-related information as described in their sections above; do not interpret local storage of training results as meaning that the entire App is offline or collects no data. Local two-player mode runs on one device; it is not an online matchmaking or messaging service.
 
 Support information may be handled by our email provider and people assisting with your request. If we hold support correspondence, we may disclose relevant information when required by applicable law or a valid legal request, or when reasonably necessary to protect users, security, or legal rights. We do not sell support correspondence. Your system or backup provider handles backup information separately as described above.
 
@@ -50,6 +66,8 @@ The App currently keeps up to 500 solo-session records and 200 local two-player 
 
 To delete training records, open the App's Settings and choose Clear training history, then confirm. The control deletes both solo and two-player histories; it preserves favorites and preferences. You can remove favorites individually through the App.
 
+Exercise-access records, including unused rewarded grants, and the App's cached Premium status remain until used, updated, or local App data is cleared. Clear training history does not reset these separate access records. Resetting storage or uninstalling may remove unused rewarded access; verified Premium can be restored through Google Play. Ad/consent and billing libraries may retain service state under their own mechanisms, and Google retains server-side records under its policies. Local deletion does not delete records already held by Google.
+
 To reset all local App data, use Android Settings → Apps → Reaction Lab → Storage (or Storage & cache) → Clear storage/Clear data, or uninstall the App. Device labels may differ. Local deletion cannot recall existing backups; manage those separately through the provider. There is no App account to delete.
 
 Support correspondence is retained only for as long as reasonably needed to address your request, related issues, and applicable legal obligations. You may request deletion by contacting us. We will explain if a specific obligation requires us to retain some correspondence. We cannot remotely erase records that exist only on your device.
@@ -58,17 +76,17 @@ Support correspondence is retained only for as long as reasonably needed to addr
 
 Local records use Android's private app-storage protections. Protect your device with appropriate security controls and manage access to your backups and email. No storage or communication method is completely secure; we do not promise absolute security.
 
-If you contact support or enable system backup, the relevant email or backup provider may process information in countries other than where you live, under its policies and applicable safeguards. We do not operate a separate international server for your local exercise records.
+If you use advertising, consent, or billing services, Google may process service data in other countries under its policies. If you contact support or enable system backup, the relevant email or backup provider may process information in countries other than where you live, under its policies and applicable safeguards. We do not operate a separate international server for your local exercise records.
 
 ## Children and younger users
 
-The current App has no account registration, chat, or user-content upload service. Training records remain local except for system-managed backup described above. A parent or guardian should supervise use where appropriate and help manage device storage and backup choices.
+The current App has no account registration, chat, or user-content upload service. Training records remain local except for system-managed backup described above. A parent or guardian should supervise use where appropriate and help manage device storage, backup, advertising choices, and purchases. Purchases by younger users require appropriate parent or guardian authorization and Google Play purchase controls. Advertising practices and availability must follow the age-related restrictions applicable to the distributed version; this policy does not claim that personalized advertising is appropriate for children.
 
 We do not knowingly ask children to submit personal information through the App. If you believe a child has sent personal information to our support email and you want it removed, contact us with enough detail to locate the correspondence. We will address the request in accordance with applicable law. This statement does not replace the App's age rating or the target-audience information shown in its store listing.
 
 ## Your choices and privacy requests
 
-You can use the App without an account, change preferences, remove favorites, clear history, reset local storage, and control system backup. Depending on applicable law, you may also have rights to access, correct, delete, or restrict the use of personal information held through support correspondence, and to raise a concern with your local privacy regulator.
+You can use the App without an App account, change preferences, remove favorites, clear history, reset local storage, control system backup, manage available ad privacy choices, and restore eligible purchases. Google Play purchases require a Google Play account. You can open this Privacy Policy and the Terms of Use from Settings or the Premium screen. For information held by Google, use the controls and request channels in Google's Privacy Policy; contacting us cannot directly erase Google's independent records. Depending on applicable law, you may also have rights to access, correct, delete, or restrict the use of personal information held through support correspondence, and to raise a concern with your local privacy regulator.
 
 Email us using the contact below and identify the App and your request. We may ask for information reasonably necessary to verify a request; do not send unnecessary identity documents. Because we have no account or server copy of your local history, we cannot retrieve it for you from your device.
 
@@ -78,7 +96,7 @@ These static policy pages are hosted on GitHub Pages and do not embed advertisin
 
 ## Changes to this policy
 
-We may update this policy when the App or its information practices change. The updated date will identify the revised version. Where required, we will provide additional notice or obtain consent before introducing new processing. Adding advertising, analytics, online features, or payment services would require a fresh review of these disclosures.
+We may update this policy when the App or its information practices change. The updated date will identify the revised version. Where required, we will provide additional notice or obtain consent before introducing new processing. Changes to advertising, analytics, online features, or payment services require a review of these disclosures against the released App.
 
 ## Contact us
 

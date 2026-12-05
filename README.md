@@ -1,6 +1,6 @@
 # Reaction Training — Terms & Privacy
 
-Bộ tài liệu tiếng Anh được viết ngày 15/11/2026 sau khi đối chiếu source Reaction
+Bộ tài liệu tiếng Anh được viết ngày 05/12/2026 sau khi đối chiếu source Reaction
 Training và cách trình bày bộ pháp lý AR Drawing Sketchar. Không sửa app AR Drawing.
 
 ## File
@@ -27,8 +27,8 @@ font/tài nguyên từ xa hoặc công cụ theo dõi; `.nojekyll` phục vụ f
 
 Thư mục này có `.git` riêng và được `.gitignore` của app Android bỏ qua.
 Commit/push từ thư mục này; không đưa mã nguồn Android hoặc khóa ký vào repo policy.
-Chưa gắn màn hình/link pháp lý vào ứng dụng Android.
+Ứng dụng mở hai trang này từ Cài đặt và màn Premium, kể cả khi Billing chưa được cấu hình.
 
 Khi sửa nội dung, đồng bộ cả HTML và Markdown, cập nhật ngày và đối chiếu lại bản
-release thực tế. Không dùng tài liệu này cho một bản phát hành đã thêm quảng cáo,
-analytics, tài khoản hoặc thanh toán mà chưa rà soát lại.
+release thực tế. Bản hiện tại mô tả AdMob rewarded, UMP và Google Play Billing Premium trọn đời.
+Rà soát lại khi thay đổi SDK hoặc cách xử lý dữ liệu.

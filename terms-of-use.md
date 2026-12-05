@@ -1,6 +1,6 @@
 # Terms of Use — Reaction Training
 
-Last updated: November 15, 2026
+Last updated: December 5, 2026
 
 ## About these Terms
 
@@ -12,7 +12,23 @@ By using the App, you agree to these Terms. If you do not agree, stop using the 
 
 The App offers reaction, attention, memory, coordination, and timing exercises, local solo-session history, favorites, preferences, and two-player activities on one device. Features depend on your device, Android version, screen, and available hardware. Certain exercises use sound, vibration, volume buttons, or the accelerometer. Core exercises and local history work offline.
 
-The current App does not include subscriptions, in-app purchases, advertising, online accounts, or an online leaderboard. These Terms do not authorize an undisclosed charge. If paid features or online services are introduced, their applicable terms and privacy information will be provided before you choose to use or purchase them.
+The App provides free exercises, limited daily access to other exercises, optional rewarded advertising for additional exercise access, and optional lifetime Premium purchased through Google Play. There is no Premium subscription or automatic renewal. The App does not provide an App account or online leaderboard. Advertising, purchases, and purchase restoration require external services and may require an internet connection.
+
+## Free access and rewarded advertising
+
+Some exercises are available without a daily limit. Other exercises share a daily free-session allowance; after it is used, the App may offer a rewarded ad for an additional session of the selected exercise, or the option to purchase Premium. The App displays the applicable choices before you proceed. Rewarded access is granted only when the advertising service reports that the reward was earned; closing an ad early does not qualify. Ads may be unavailable because of connectivity, inventory, privacy choices, or service configuration. An unavailable or incomplete ad does not create a right to an unearned reward.
+
+Rewarded access is a local exercise entitlement with no cash value. Unused rewarded grants may be lost if you clear App data, uninstall, or change devices; they are not synchronized to a developer account. Privacy messages and available ad choices are described in the Privacy Policy. You do not have to buy Premium or watch an ad to use the permanently free exercises.
+
+## Premium purchases, restoration, and refunds
+
+Premium is a non-consumable, one-time purchase for lifetime access to the App's Premium exercises without daily limits or rewarded-ad requirements. While verified Premium is active, the App disables its ad requests. Lifetime refers to the purchased entitlement for this App while the App and its relevant services remain available; it is not a subscription and does not promise indefinite service operation. This description does not limit mandatory consumer rights.
+
+The current price, currency, applicable taxes, and purchase details are shown by Google Play before you confirm payment. The App uses Google Play's current localized price rather than a fixed price in these Terms. No charge is made merely by opening the Premium screen. Google Play handles payment and receipts under its terms (https://play.google.com/about/play-terms/). Only an authorized purchase confirmed and verified through Google Play unlocks Premium; pending or failed payments do not grant access.
+
+Use Restore purchases on the Premium screen with the same Google Play account used for the purchase. Restoration requires Google Play availability, network access, and a valid entitlement; a different account or an unsupported store may not restore it. Clearing training history does not cancel Premium. A refund, chargeback, cancellation of a pending purchase, or revocation by Google Play may prevent or remove Premium access when the entitlement is checked.
+
+Refund requests are subject to Google Play's refund policies (https://support.google.com/googleplay/answer/2479637) and applicable consumer law. You can request help through Google Play or contact us with the order reference and relevant details. We do not impose a blanket no-refund rule or exclude remedies required by law. Deleting the App is not a refund request. Younger users must have any authorization required from a parent or legal guardian before purchasing.
 
 ## Safe use and limits of training results
 
@@ -38,7 +54,7 @@ Two-player results are local practice results, not official competition records.
 
 ## Third-party services
 
-App distribution, updates, Android features, backup, and support email may involve independent service providers. Those services have their own terms and policies. You are responsible for any internet or mobile-data charges imposed by your provider, including for downloads, updates, email, or system backup. We do not control independent third-party services; this does not exclude responsibility that applicable law places on us.
+App distribution, updates, Android features, backup, Google AdMob advertising, UMP consent messaging, Google Play Billing, and support email involve independent service providers. Google processes advertising and purchase information as explained in the Privacy Policy. Service availability, ad inventory, and payment or restore results can depend on those providers. Those services have their own terms and policies. You are responsible for any internet or mobile-data charges imposed by your provider, including for downloads, updates, advertising, purchases, email, or system backup. We do not control independent third-party services; this does not exclude responsibility that applicable law places on us.
 
 ## Updates and availability
 
