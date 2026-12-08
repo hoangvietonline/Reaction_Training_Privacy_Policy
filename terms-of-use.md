@@ -1,6 +1,6 @@
 # Terms of Use — Reaction Training
 
-Last updated: December 5, 2026
+Last updated: December 8, 2026
 
 ## About these Terms
 
@@ -50,11 +50,11 @@ Do not unlawfully copy or redistribute the App or its content, interfere with it
 
 You remain responsible for your device and decisions to clear or preserve local records. History, favorites, and preferences may be lost when storage is cleared, the App is removed, a device fails, or an update or system restore changes local data. The App has no developer-operated account synchronization or recovery service. Android backup may be available under your system settings, but we do not guarantee that it will preserve or restore particular records.
 
-Two-player results are local practice results, not official competition records. Use shared-device play fairly and with the other player's agreement. Our Privacy Policy describes local processing, system backup, retention, deletion, and support correspondence.
+Two-player results are local practice results, not official competition records. Use shared-device play fairly and with the other player's agreement. Our Privacy Policy describes local processing, system backup, Firebase analytics and crash reporting, retention, deletion, and support correspondence.
 
 ## Third-party services
 
-App distribution, updates, Android features, backup, Google AdMob advertising, UMP consent messaging, Google Play Billing, and support email involve independent service providers. Google processes advertising and purchase information as explained in the Privacy Policy. Service availability, ad inventory, and payment or restore results can depend on those providers. Those services have their own terms and policies. You are responsible for any internet or mobile-data charges imposed by your provider, including for downloads, updates, advertising, purchases, email, or system backup. We do not control independent third-party services; this does not exclude responsibility that applicable law places on us.
+App distribution, updates, Android features, backup, Google AdMob advertising, UMP consent messaging, Google Play Billing, and support email involve third-party services. We use Google Analytics for Firebase to understand app usage and Firebase Crashlytics to diagnose crashes and improve app stability. Our Privacy Policy explains how Google processes advertising, purchase, usage, and crash-related information. Service availability, ad inventory, and payment or restore results can depend on those providers. Those services have their own terms and policies. You are responsible for any internet or mobile-data charges imposed by your provider, including for downloads, updates, advertising, purchases, email, or system backup. We do not control independent third-party services; this does not exclude responsibility that applicable law places on us.
 
 ## Updates and availability
 
